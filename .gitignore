@@ -1,0 +1,35 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+*.log
+*.wlf
+*.fsdb
+
+# Synthesis / P&R outputs (large binaries)
+*.gds
+*.gds.gz
+*.db
+*.lib
+*.lef
+*.def
+*.spef
+*.sdf
+*.vst
+*.scan
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build
+build/
+dist/
+*.o
+*.a
