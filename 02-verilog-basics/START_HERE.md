@@ -37,11 +37,12 @@ If you learn VHDL, you'd have to learn Verilog anyway later. So learn Verilog fi
 - Start at "Verilog in One Day" → then go topic by topic.
 - **Best free reference on the internet for Verilog syntax.**
 
-### 2. NPTEL — Hardware Modeling using Verilog (IIT Kharagpur)
-🔗 Search "NPTEL Hardware Modeling Using Verilog" on YouTube / nptel.ac.in
-- Free video lectures by Prof. Indranil Sengupta.
-- Proper academic grounding, exam-oriented, certificate available.
-- Watch this alongside asic-world. ~40 lectures.
+### 2. NPTEL — Digital Design with Verilog (IIT Guwahati)
+🔗 Search "NPTEL Digital Design with Verilog" on nptel.ac.in
+- 12 weeks, **Core** course, 3 credits. Prof. Chandan Karfa + Prof. Aryabartta Sahu.
+- Best of the three NPTEL Verilog options — deepest on FSM modeling and RTL design.
+- Weeks 1–4 (K-map, minimization) are revision for you — skim fast.
+- Full comparison and a week-by-week plan: `06-notes-and-resources/NPTEL_PLAN.md`
 
 ### 3. HDLBits — Practice Platform (MOST IMPORTANT)
 🔗 https://hdlbits.01xz.net/
