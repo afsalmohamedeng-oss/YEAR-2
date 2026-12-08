@@ -37,12 +37,13 @@ If you learn VHDL, you'd have to learn Verilog anyway later. So learn Verilog fi
 - Start at "Verilog in One Day" → then go topic by topic.
 - **Best free reference on the internet for Verilog syntax.**
 
-### 2. NPTEL — Digital Design with Verilog (IIT Guwahati)
-🔗 Search "NPTEL Digital Design with Verilog" on nptel.ac.in
-- 12 weeks, **Core** course, 3 credits. Prof. Chandan Karfa + Prof. Aryabartta Sahu.
-- Best of the three NPTEL Verilog options — deepest on FSM modeling and RTL design.
-- Weeks 1–4 (K-map, minimization) are revision for you — skim fast.
-- Full comparison and a week-by-week plan: `06-notes-and-resources/NPTEL_PLAN.md`
+### 2. NPTEL — Digital Design with Verilog (IIT Guwahati) — ON YOUTUBE
+🔗 **https://www.youtube.com/playlist?list=PLwdnzlV3ogoVlY7iVqr-FhWUQEX7JDdiP**
+- 44 lectures, free, permanent, **no enrollment needed**. Channel: NPTEL IIT Guwahati.
+- Prof. Chandan Karfa + Prof. Aryabartta Sahu. Deepest NPTEL course on FSM + RTL.
+- Lectures 1–14 are digital electronics revision → watch at 1.5× and move on.
+- The official course page only opens during a semester. **Don't wait for it.**
+- Full lecture map + plan: `06-notes-and-resources/VERILOG_RESOURCES.md`
 
 ### 3. HDLBits — Practice Platform (MOST IMPORTANT)
 🔗 https://hdlbits.01xz.net/

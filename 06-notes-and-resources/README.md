@@ -8,8 +8,14 @@
 - Samir Palnitkar — Verilog HDL
 - Chris Spear — SystemVerilog for Verification
 
+## My Plans In This Folder
+- `VERILOG_RESOURCES.md` — where to learn Verilog right now (YouTube playlist + lecture map)
+- `NPTEL_PLAN.md` — comparison of the 3 NPTEL Verilog courses + semester plan
+
 ## Useful Links
-- NPTEL: Digital Electronics, Verilog, VLSI
+- **Verilog lectures (IIT Guwahati, free):** https://www.youtube.com/playlist?list=PLwdnzlV3ogoVlY7iVqr-FhWUQEX7JDdiP
+- **HDLBits practice:** https://hdlbits.01xz.net/
+- ASIC-World: http://www.asic-world.com/verilog/
 - OpenROAD: https://github.com/The-OpenROAD-Project/OpenROAD
 - Yosys: https://github.com/YosysHQ/yosys
 - OpenSTA: https://github.com/The-OpenROAD-Project/OpenSTA
