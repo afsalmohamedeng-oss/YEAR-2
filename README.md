@@ -1,7 +1,7 @@
 # YEAR-2 — Afsal Mohamed | Journey to NVIDIA (VLSI: Physical Design + Verification)
 
-> **Who am I?** Afsal Mohamed, 2nd Year B.E. ECE, Salem, Tamil Nadu.
-> **My Goal:** Place at **NVIDIA** in VLSI Design — focused on **Physical Design** and **Verification**.
+> **Who am I?** Afsal Mohamed, 2nd Year B.E. ECE, Karaikudi, Tamil Nadu.
+> **My Goal:** Place at **NVIDIA** in VLSI Design — focused on **Physical Design** or **Verification**.
 > **This Repo:** My complete 2nd-year learning journal. Everything I learn, code, simulate, and build will be documented here.
 
 ---
