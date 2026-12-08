@@ -87,8 +87,19 @@ YEAR-2/
 
 ---
 
+## 📅 Weekly Log
+
+### Week of 8 Dec 2026
+- Watched NPTEL "Digital Design with Verilog" — Lec 0 and Lec 1 (IIT Guwahati, YouTube)
+- Solved 3 HDLBits problems: **Wire, GND, NOR** — all passed
+- Solutions saved in `02-verilog-basics/04-hdlbits/`
+- Next: Vectors section + install Ubuntu
+
+---
+
 ## ✅ Progress Tracker
 
+- [x] **HDLBits started — 3 problems solved** (Wire, GND, NOR) ✅ *Dec 2026*
 - [ ] Install Ubuntu + Tools
 - [ ] Revise Combinational Circuits
 - [ ] Revise Sequential Circuits + FSM
