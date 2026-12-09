@@ -92,6 +92,9 @@ YEAR-2/
 ### Week of 8 Dec 2026
 - Watched NPTEL "Digital Design with Verilog" — Lec 0 and Lec 1 (IIT Guwahati, YouTube)
 - Solved 3 HDLBits problems: **Wire, GND, NOR** — all passed
+- Solved 5 more problems practising **truth table → circuit** (sum-of-products)
+- Designed a **2:1 MUX** three different ways (ternary, boolean, if/else) + wrote a testbench proving all three agree
+- **HDLBits total: 8 problems**
 - Solutions saved in `02-verilog-basics/04-hdlbits/`
 - Next: Vectors section + install Ubuntu
 
@@ -99,12 +102,13 @@ YEAR-2/
 
 ## ✅ Progress Tracker
 
-- [x] **HDLBits started — 3 problems solved** (Wire, GND, NOR) ✅ *Dec 2026*
+- [x] **HDLBits — 8 problems solved** (Wire, GND, NOR, truth tables, 2:1 MUX) ✅ *Dec 2026*
 - [ ] Install Ubuntu + Tools
 - [ ] Revise Combinational Circuits
 - [ ] Revise Sequential Circuits + FSM
 - [ ] Verilog: Half Adder / Full Adder
-- [ ] Verilog: MUX, Decoder, ALU
+- [x] Verilog: **2:1 MUX** ✅
+- [ ] Verilog: Decoder, Encoder, ALU
 - [ ] Verilog: Flip-Flops, Counters, Shift Registers
 - [ ] SystemVerilog Basics
 - [ ] Synthesis with Yosys
