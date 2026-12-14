@@ -40,6 +40,7 @@ This folder is my daily practice log. Every problem I solve gets its solution sa
 | NOR | `04-nor.v` | gate from ~ and \|, operator precedence |
 | Truth table → logic (×5) | `05-truth-table-to-logic.v` | **sum-of-products method** |
 | 2:1 MUX | `06-mux-2to1.v` | ternary, boolean, and if/else versions + 4:1 MUX |
+| 7458 | `07-7458.v` | combine AND and OR gates; passed on HDLBits |
 
 ---
 
