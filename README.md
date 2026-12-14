@@ -89,6 +89,11 @@ YEAR-2/
 
 ## 📅 Weekly Log
 
+### Latest update
+- Completed a thorough study of Verilog basics.
+- Designed a 7458 chip circuit using gates.
+- Learned new concepts along the way; notes and code can be added later.
+
 ### Week of 8 Dec 2026
 - Watched NPTEL "Digital Design with Verilog" — Lec 0 and Lec 1 (IIT Guwahati, YouTube)
 - Solved 3 HDLBits problems: **Wire, GND, NOR** — all passed
